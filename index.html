@@ -50,6 +50,8 @@
   }
   .demo-cta svg{width:17px;height:17px;flex:none}
   .demo-cta:active{transform:scale(.97)}
+  .demo-actions{display:flex;gap:8px;flex-wrap:wrap}
+  .demo-cta.whatsapp{background:#06351a;color:#7bf0a8}
 
   /* ---------- Hero ---------- */
   .hero{position:relative;overflow:hidden;background:var(--bg2)}
@@ -303,6 +305,17 @@
     padding:14px 18px;text-align:center;
   }
   .btn-instagram svg{width:22px;height:22px;flex:none}
+  .btn-whatsapp{
+    width:100%;min-height:58px;border-radius:15px;text-decoration:none;
+    background:linear-gradient(180deg,#2ee06f,var(--green));color:#06351a;
+    font-weight:800;font-size:1.02rem;display:flex;align-items:center;justify-content:center;gap:10px;
+    padding:14px 18px;text-align:center;
+  }
+  .btn-whatsapp svg{width:22px;height:22px;flex:none}
+  .btn-whatsapp:active,.btn-instagram:active{transform:scale(.985)}
+  .cta-row{display:flex;flex-direction:column;gap:12px;max-width:520px;margin:0 auto}
+  .cta-row .btn-instagram,.cta-row .btn-whatsapp{flex:1}
+  .sheet-foot .btn-instagram{margin-top:10px}
   .btn-ghost{
     width:100%;min-height:50px;border-radius:14px;margin-top:10px;
     background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:700;
@@ -373,11 +386,13 @@
   }
   .no-monthly svg{width:24px;height:24px;flex:none;color:var(--green)}
   .sell-cta{text-align:center}
-  .sell-cta .btn-instagram{max-width:520px;margin:0 auto}
   .sell-cta p{color:var(--faint);font-size:.9rem;margin:14px 0 0}
+  .sell-cta p strong{color:var(--muted)}
 
   footer{padding:30px 18px 12px;text-align:center;color:var(--faint);font-size:.88rem;line-height:1.65}
   footer strong{color:var(--muted)}
+  footer a{color:var(--orange2);font-weight:700;text-decoration:none}
+  footer a:active{text-decoration:underline}
 
   @media (min-width:760px){
     .hero-in{grid-template-columns:1.05fr .95fr;padding:52px 18px 60px}
@@ -386,6 +401,7 @@
     .steps{grid-template-columns:repeat(3,1fr)}
     .perks{grid-template-columns:1fr 1fr}
     .pricing-grid{grid-template-columns:1fr 1fr}
+    .cta-row{flex-direction:row;max-width:780px}
     .sheet{left:50%;right:auto;width:min(620px,94vw);transform:translate(-50%,105%);border-radius:24px 24px 0 0}
     .sheet.show{transform:translate(-50%,0)}
     .menu-section{scroll-margin-top:150px}
@@ -406,11 +422,17 @@
 <!-- Faixa de demonstração -->
 <div class="demo-bar">
   <div class="demo-bar-in">
-    <p><strong>DEMONSTRAÇÃO</strong> — cardápio de exemplo feito pelo Bruno, de Piquete. O da sua lanchonete pode ficar assim.</p>
-    <a class="demo-cta" href="https://instagram.com/bruno_uchoas_" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
-      @bruno_uchoas_
-    </a>
+    <p><strong>DEMONSTRAÇÃO</strong> — cardápio de exemplo feito pelo <strong>Bruno Uchoas</strong>, de Piquete. Quer um assim pra sua lanchonete? É só me chamar:</p>
+    <div class="demo-actions">
+      <a class="demo-cta whatsapp" href="https://wa.me/5512992537876?text=Oi%2C%20Bruno!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20do%20card%C3%A1pio%20digital%20e%20quero%20um%20pra%20minha%20loja." target="_blank" rel="noopener" aria-label="Chamar o Bruno no WhatsApp, número (12) 99253-7876">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3.5A11.9 11.9 0 0 0 12 2C5.5 2 .2 7.3.2 13.8c0 2.1.6 4.1 1.6 6L.1 26l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3-2.1-2.2-5-3.4-8.3-3.4Zm0 19.7c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.6 1 1-3.5-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.8 4.3 2.8 6.9 0 5.4-4.4 9.8-9.9 9.8Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4Z" transform="scale(.82)"/></svg>
+        (12) 99253-7876
+      </a>
+      <a class="demo-cta" href="https://instagram.com/bruno_uchoas_" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
+        @bruno_uchoas_
+      </a>
+    </div>
   </div>
 </div>
 
@@ -561,18 +583,27 @@
     </div>
 
     <div class="sell-cta">
-      <a class="btn-instagram" href="https://instagram.com/bruno_uchoas_" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
-        Quero um cardápio assim pra minha loja
-      </a>
-      <p>Chama no Instagram <strong>@bruno_uchoas_</strong> que eu te explico como funciona, sem compromisso.</p>
+      <div class="cta-row">
+        <a class="btn-whatsapp" href="https://wa.me/5512992537876?text=Oi%2C%20Bruno!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20do%20card%C3%A1pio%20digital%20e%20quero%20um%20pra%20minha%20loja." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3.5A11.9 11.9 0 0 0 12 2C5.5 2 .2 7.3.2 13.8c0 2.1.6 4.1 1.6 6L.1 26l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3-2.1-2.2-5-3.4-8.3-3.4Zm0 19.7c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.6 1 1-3.5-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.8 4.3 2.8 6.9 0 5.4-4.4 9.8-9.9 9.8Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4Z" transform="scale(.82)"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn-instagram" href="https://instagram.com/bruno_uchoas_" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
+          Chamar no Instagram
+        </a>
+      </div>
+      <p>Sou o <strong>Bruno Uchoas</strong>, de Piquete. Me chama no WhatsApp <strong>(12) 99253-7876</strong> ou no Instagram <strong>@bruno_uchoas_</strong> que eu te explico como funciona, sem compromisso.</p>
     </div>
   </div>
 </section>
 
 <footer>
   A <strong>Sabor da Praça Lanches</strong> é uma lanchonete fictícia, criada só para esta demonstração.<br />
-  Cardápio feito por <strong>Bruno Uchoas</strong>, de Piquete.
+  Cardápio feito por <strong>Bruno Uchoas</strong>, de Piquete — WhatsApp
+  <a href="https://wa.me/5512992537876?text=Oi%2C%20Bruno!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20do%20card%C3%A1pio%20digital%20e%20quero%20um%20pra%20minha%20loja." target="_blank" rel="noopener">(12) 99253-7876</a>
+  · Instagram
+  <a href="https://instagram.com/bruno_uchoas_" target="_blank" rel="noopener">@bruno_uchoas_</a>
 </footer>
 
 <!-- Barra da sacola -->
@@ -631,9 +662,13 @@ Taxa de entrega: R$ 5,00
     <p class="preview-explain">Na loja de verdade, ao tocar em <strong>“Enviar pedido”</strong> o cliente cai direto no WhatsApp da lanchonete com essa mensagem prontinha. <strong>Sem taxa por pedido</strong> e sem você precisar perguntar item por item.</p>
   </div>
   <div class="sheet-foot">
+    <a class="btn-whatsapp" href="https://wa.me/5512992537876?text=Oi%2C%20Bruno!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20do%20card%C3%A1pio%20digital%20e%20quero%20um%20pra%20minha%20loja." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3.5A11.9 11.9 0 0 0 12 2C5.5 2 .2 7.3.2 13.8c0 2.1.6 4.1 1.6 6L.1 26l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3-2.1-2.2-5-3.4-8.3-3.4Zm0 19.7c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.6 1 1-3.5-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.8 4.3 2.8 6.9 0 5.4-4.4 9.8-9.9 9.8Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4Z" transform="scale(.82)"/></svg>
+      Quero um cardápio assim — WhatsApp (12) 99253-7876
+    </a>
     <a class="btn-instagram" href="https://instagram.com/bruno_uchoas_" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
-      Quero um cardápio assim pra minha loja
+      Quero um cardápio assim — Instagram @bruno_uchoas_
     </a>
     <button class="btn-ghost" type="button" id="new-order">Voltar e montar outro pedido</button>
   </div>
